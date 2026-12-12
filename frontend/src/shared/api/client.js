@@ -1,4 +1,4 @@
-const API_BASE = (import.meta.env.VITE_API_BASE_URL || '/api').replace(/\/$/, '');
+const API_BASE = 'https://palplumbingandhardwarebackend.vercel.app/api';
 
 async function request(path, options = {}) {
   const normalizedPath = path.startsWith('/') ? path : `/${path}`;
